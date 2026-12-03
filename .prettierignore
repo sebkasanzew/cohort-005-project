@@ -1,0 +1,10 @@
+node_modules
+build
+.react-router
+coverage
+package-lock.json
+skills-lock.json
+*.db
+drizzle/meta
+.agents
+.claude
